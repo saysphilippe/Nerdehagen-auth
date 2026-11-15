@@ -84,7 +84,7 @@
         }
       },
       "shareLibrary": true,
-      "shareAms": true,
+      "shareAms": false,
       "shareSpoolman": true
     },
     {
