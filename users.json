@@ -84,7 +84,8 @@
         }
       },
       "shareLibrary": true,
-      "shareAms": true
+      "shareAms": true,
+      "shareSpoolman": true
     },
     {
       "name": "athill",
