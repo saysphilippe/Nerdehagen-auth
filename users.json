@@ -84,7 +84,14 @@
         }
       },
       "shareLibrary": true,
-      "shareAms": true
+      "shareAms": true,
+      "reset": {
+        "kdf": "hkdf",
+        "salt": "iMGVP5Yk1oz8+VvX04oKcQ==",
+        "iv": "W3LdHTJ0RGpMMFUU",
+        "data": "CnWMn4YbayI3jy0q343ODtQpXEeV9Mkhz8akUm1UDc0vmkrb5Rnp1y0hgzzmgFQQdM6NRgRahW4bzoXmBWBaIje658OFIMtGbFsGgs5g6q1gxGrfxnAtN+Sm6a8hpueE94rggojb7xUsG1npgQ==",
+        "exp": "2026-11-15T17:36:38.419Z"
+      }
     },
     {
       "name": "athill",
