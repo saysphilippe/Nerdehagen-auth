@@ -83,7 +83,7 @@
           "data": "QwBb1TdKqxoCk8kLDkxjx3G/Xu6rEtCiUH8HxnAsW/0gDBWjs+BgS+Cod5tKW4pjx4i2Ze7btL5t77/wOnHiHmrn4a/YdgjYv/+eu7CyaJopry8fWU5VkTRVuqm1Ii48nR3WYt25P4XX+HxT2A=="
         }
       },
-      "shareLibrary": true,
+      "shareLibrary": false,
       "shareAms": false,
       "shareSpoolman": true
     },
