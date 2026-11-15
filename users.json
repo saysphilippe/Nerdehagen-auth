@@ -70,28 +70,21 @@
       "color": "#0891b2",
       "mustChange": false,
       "kp": {
-        "pub": "BHBZx8abqQgz115lO54LBup3k1RNoFghNsuP9j/YgDJpU+jcg8+CnhW+3OcjMfjpZH8Vh3TQGZ156ZgUm6awMgg=",
+        "pub": "BPkpa+FVEDeM0ZU3BbyBETHD9JTd2Y77vLQGSfiNR/JwNMWoS8TPX99/w0x2VkNSkJy2f1HdRV8cutyynnnFWz0=",
         "priv": {
-          "salt": "AObHo1IxTRLQGVUOnqsVGg==",
-          "iv": "tYE0ZYCfNw+TMlma",
-          "data": "e8RKWYgsgclu5fRpmn6TPWhV+6GbUznRcxjeF1/Dv9WK01WWjOKZL3gzthikwO0SBjvvJxBoEU4Yu6TsovArx2BESCujZRWWPUCSI32+7v+wD7OEB59zPxtO+/n7EkjxybPOCTov4x4cNpIR3aZh8bHQzZCprIanvgKgoEnxInQ+ZH54d6yP9OAOZCSjK6FbiTN6a4mlM6mvmDyrkDaQfnEFDmk00VTFfTm42rzpBVklRNSX7l9dvJz2M8J+2iPjJOdSWJdGCgU=",
+          "salt": "5rWd9bxVOzWBMHPOyYtMIQ==",
+          "iv": "9batkkusoOWYWq67",
+          "data": "phQmCcojHnh+mmCjAWcwqPSUwan/NwVCKpoEcGXpnBOyhaGOI6qnM4rKEcMaBvMwdJBDZ3SAi/jJq+UB6BT9XXANfg9C9IHyOMR1x/q3bCnbUHXnSWD8fej1wQt2OTZ8C0e3Rk8GP+g9O342R+lc+0zJGErGBVCDTElD87vDtXMijm46A4l+k/VF9HpewCtAziCLsB0xRQAZ0UFweF5XYwma0sG0hw9U+SoI2lvY/cwEaP0E9WH9yfKRW5rSE1fbLyLmUZt2QQc=",
           "iter": 600000
         },
         "box": {
-          "epk": "BCA2vT5xZYW8hPxFb7nG80qjYKqAngXQsyRSshnSrl+1Rv5sghMZPB/JQcv1NuULVTH30xdXNRrK253u/1fcpZs=",
-          "iv": "XZZlltCsHPJxi6Z2",
-          "data": "rr35GnQ1c6IOGAnwOGiBxvY1J+ifUrwev9/BYiaSehMmWd+HdanQDG1YrcbOBRU3HGwIiAG7VykSIu/gin/qzZ5H932k92YAUNU3hSLVCxpoMD/c8RwxazY0uSMUBpoRcq5T/CFTLpn2cWJxZA=="
+          "epk": "BGql8t9iLCjwWu6e+zMfgRThHcWrSvfAd23/Zx2QnwueSX7gcjM0IsK2nRL5PhviFH1x4Ne+VNhmKOWG754iXKY=",
+          "iv": "GnVJJXGAgLlNdVvy",
+          "data": "QwBb1TdKqxoCk8kLDkxjx3G/Xu6rEtCiUH8HxnAsW/0gDBWjs+BgS+Cod5tKW4pjx4i2Ze7btL5t77/wOnHiHmrn4a/YdgjYv/+eu7CyaJopry8fWU5VkTRVuqm1Ii48nR3WYt25P4XX+HxT2A=="
         }
       },
       "shareLibrary": true,
-      "shareAms": true,
-      "reset": {
-        "kdf": "hkdf",
-        "salt": "iMGVP5Yk1oz8+VvX04oKcQ==",
-        "iv": "W3LdHTJ0RGpMMFUU",
-        "data": "CnWMn4YbayI3jy0q343ODtQpXEeV9Mkhz8akUm1UDc0vmkrb5Rnp1y0hgzzmgFQQdM6NRgRahW4bzoXmBWBaIje658OFIMtGbFsGgs5g6q1gxGrfxnAtN+Sm6a8hpueE94rggojb7xUsG1npgQ==",
-        "exp": "2026-11-15T17:36:38.419Z"
-      }
+      "shareAms": true
     },
     {
       "name": "athill",
