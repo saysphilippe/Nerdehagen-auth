@@ -242,7 +242,14 @@
     {
       "name": "dingsboms",
       "color": "#ca8a04",
-      "mustChange": true
+      "mustChange": true,
+      "reset": {
+        "kdf": "hkdf",
+        "salt": "Gfkxwk+EGscH3uZxGHLzWA==",
+        "iv": "92VmTLddGVe/nMKF",
+        "data": "eElpHGvSWfnj4LygBKiO5beQqDg+o+fPwE1MbaZa60RLJ9R+mayFdXGgWWwTLnetvqYW+tcdib5Yk+cW/CozTLIEnk7X+NwjpSJEdZYg4L5XxPLEQs4XM9P6+zfAwwmCsaloXvufrSiPy+//8A==",
+        "exp": "2026-12-09T01:06:19.022Z"
+      }
     }
   ]
 }
