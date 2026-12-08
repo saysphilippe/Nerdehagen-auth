@@ -238,6 +238,11 @@
           "data": "AiR3KU/JoS0PYmZEK2hZDuv1WM30PA+KSBqWcJa5mZUUgzHAxU9b5yXg+cpFj5ZuC0cwRn/78BIMOpZyADKl3KrliaQwXtIYmaycDuHeVHgs0SiSQTZwV/NhNIyKLAaUMDtLpcB199vrRPyDEQ=="
         }
       }
+    },
+    {
+      "name": "dingsboms",
+      "color": "#ca8a04",
+      "mustChange": true
     }
   ]
 }
