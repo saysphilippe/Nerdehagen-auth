@@ -242,13 +242,20 @@
     {
       "name": "dingsboms",
       "color": "#ca8a04",
-      "mustChange": true,
-      "reset": {
-        "kdf": "hkdf",
-        "salt": "Gfkxwk+EGscH3uZxGHLzWA==",
-        "iv": "92VmTLddGVe/nMKF",
-        "data": "eElpHGvSWfnj4LygBKiO5beQqDg+o+fPwE1MbaZa60RLJ9R+mayFdXGgWWwTLnetvqYW+tcdib5Yk+cW/CozTLIEnk7X+NwjpSJEdZYg4L5XxPLEQs4XM9P6+zfAwwmCsaloXvufrSiPy+//8A==",
-        "exp": "2026-12-09T01:06:19.022Z"
+      "mustChange": false,
+      "kp": {
+        "pub": "BOWELlzqM6x3XlKUZn0uf0IKfTUUqKmyTarEyh0xNo+Lcn4+syk/wjzoDZT6RCMT3CbW2rvhjNf86fMy0BmMJ7s=",
+        "priv": {
+          "salt": "EtBmju4+clv1o/Mj1U39nA==",
+          "iv": "fm3zycLUzqPkbych",
+          "data": "np0Ad6jHXcXhia6sC5SHQ3UQDWZKZufvzlx/vYYlvQ3FbTI5mMQY3hDYE72BpuS+JSAfXxPmxzbKlyCbIpAfWLOtt5TxD5N/1PyMZyOTpMw4dul1K++shRXWy7BoCQvyKeGtSroOKRO9OjbTImdQB2QyrR3ZkOxR6lvKclkjgVQu95PQxRYMkX9C6qDn7mbGzRg9n5SQwMrxt7BAqQkPafUUkwqdLF+wmlw0Rb5iitqYXo8EK+MuWbpuixZK1t1MpS2gvInTxVM=",
+          "iter": 600000
+        },
+        "box": {
+          "epk": "BBuYmDE7lDaokArEHNX9BSeMtiX0avXB0qzgII/wOeeUEhVdTn2OZ+iE1IhBwPOp4DfULIRaUmiprbmxoU/6xc0=",
+          "iv": "t3eCq4LDTcygRCwl",
+          "data": "XpA1nrNJEFZ/jX7nGA5SYHAWsdmjpJ31tzCu8owEkFZP0NSbrALsjiRFHrDwRrbj3sXDpQORm/mDe0RRjmJiCCHU/LxxOY/FQAm0ZZ2ySX+zX68A8mpHcYn45iRROCNqhpplNzsZV0JeShlBkA=="
+        }
       }
     }
   ]
