@@ -145,10 +145,10 @@
       },
       "reset": {
         "kdf": "hkdf",
-        "salt": "yA+9gb1qMgIQqTp1SuUObQ==",
-        "iv": "+KDoCG8Tuig3aAJE",
-        "data": "KeYMaF4exAUQ6zADog7OWKESKCxQDUQnACCHrJI/vjZnB+CPALhFe0CuQYq9z4pvSW0mpWKBU+NHcXlywzyOYcpq9Szy4tNoufsuuO4ol7XJpV0YBnpamKef37y9Kn9KH//3vAWS3oESr/gzlw==",
-        "exp": "2026-11-05T23:26:01.335Z"
+        "salt": "lBnUAKt4LCkV0R5ZtN53uw==",
+        "iv": "0ibWGdV10Q0mpK6v",
+        "data": "yS2lYG8PdTOMmF4MAMc5nds7pr8ttWsInZk7LUPVfRI9HWVRO9Ti50Y/371IAq1zgoZRxgliVooHvB3o//iMem9sHHyjhwHjqYPVHJN/8W7Hg2O/nqyQ/WiCR+AEtrHhn0CYuLoIkxKBQWaKuA==",
+        "exp": "2026-12-10T20:09:12.051Z"
       }
     },
     {
