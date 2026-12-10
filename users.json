@@ -130,25 +130,18 @@
       "color": "#bbf245",
       "mustChange": false,
       "kp": {
-        "pub": "BATP90f2sOisP4vFcmND7mD5/WV7di1FRYYM9q9i39FDk1t1STHcGvCCyLXsWVRo1uRLhQ8Ol/Itnm2PFJiz+TQ=",
+        "pub": "BJRSkfm8IEKWU7nv0TmwjZhRdAhwU2dY9i7zH9u4RWiIVdaq04t1oU0zvJNtY+ZCFp+/Ug2WpVqlnxld2zTBjHQ=",
         "priv": {
-          "salt": "cRIRn5BbVTAvYs2NZ/qPsA==",
-          "iv": "t4kiLX8ZUja65pEG",
-          "data": "th3UMYHc5TBy7V3n/hxKRiLsvk0r99xqfwgYuAKr+OzJMQIMwLUpaSaL5w7gtWcmn31K7ggKCURJOhWCdChrMgOuhEPv6WTewJkBTPJqe/9hAVOKf/z+a20FNY4GsWSo0l4Cv4yk4TgeoRFjYCXXmagR3bcRdK76+7gpki872zBP5UZZuLW6L7egWu9BIYYWEgdrblZjVCMANHe6pNBI/GnFusYjC1kwyDJ9W9lrrGeWzX+HRVDb/GSxxCarUO+YvGZ2t6TdrDI=",
+          "salt": "f+1Ud9KTzNB6kMwmubkP/g==",
+          "iv": "n2DLPKnBVCs8dhbX",
+          "data": "TaCuJeTgJhkON4f+a1IH+1Due0gemA9K0NVKEPbBc38RPj/nFg9cdJeL5LZ6RJiv3n4CNu9qRvKPhRqOoWCVFUp0C74OWLPjW50L+du/+BxJmCd3uvHZSvv3wHACJwsanwUzhxd3QkTFOihJRRdeycR46MBYb8jLxj1jOiMK4xBWqoreHZIBCJLDPWDexzotWscPKLeqGn11t8ikMJ/TOlrZeE5p/dIIupFsEuwPWrGQtPCOGmzes5a+i3f83V7FuHD9fCgyPsY=",
           "iter": 600000
         },
         "box": {
-          "epk": "BFSSRShH6zKXrUrvDjgSYWYIt5wK+QvSQ6mLqD/fVxrjRFJCMegipDwRMPEwZah8kIXETRNrzUh9tWHVfiLTzIM=",
-          "iv": "BzsVrYq19LYInz6i",
-          "data": "SzpqLIOLi92XAeHidMwIZHY5Y/giNoKJcjL93rP6CIDfDcJla2cGK9lHKaajFXH64Bm/NiLe6pYR3K4YgKrEaITQ1qeq1psr+3+N5d9W8eegn9bnRbI7lYCwbTsji0lTnK6t48gLwzw1bR5Yow=="
+          "epk": "BPewcFIGWFxX+b5d8Cx62FoIXEJ29uIclrGX1nvEGCb7bLjC6UnYm+AuLeYGzVaI83LQLZTFwF220+rO43DIBBo=",
+          "iv": "zcqJ3w8KVqzhTdF9",
+          "data": "uKgro6lI23AOKwTqP3wA2t6Nu5B/XmbdP9yzCWt3WfFrzvyVoJ2Btyup/FDc4faEre63e+xC8XA+IzcLCXmbg1yepmk99hYQ6eM/LlALf+oukwIVGmdJ7DUSe8+L5pMWbCUz/bB4Q8oiMz8tXg=="
         }
-      },
-      "reset": {
-        "kdf": "hkdf",
-        "salt": "lBnUAKt4LCkV0R5ZtN53uw==",
-        "iv": "0ibWGdV10Q0mpK6v",
-        "data": "yS2lYG8PdTOMmF4MAMc5nds7pr8ttWsInZk7LUPVfRI9HWVRO9Ti50Y/371IAq1zgoZRxgliVooHvB3o//iMem9sHHyjhwHjqYPVHJN/8W7Hg2O/nqyQ/WiCR+AEtrHhn0CYuLoIkxKBQWaKuA==",
-        "exp": "2026-12-10T20:09:12.051Z"
       }
     },
     {
