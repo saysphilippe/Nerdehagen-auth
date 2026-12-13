@@ -29,28 +29,21 @@
       "color": "#db2777",
       "mustChange": false,
       "kp": {
-        "pub": "BGiQ+r0x8d+GQljxlPWm0PvPBZ0KVKrJk47AHfuPSpBkCC6dqbJLRduPAlhSlja6HVMbcCpOte/ih3sWqKyOY3w=",
+        "pub": "BD0w6U3/1yyAmIgVXq0BMwEh3hvynIpaT0eGtt31UHjGj9O9wmgScOHdaE1VvPMuF+Uqw/g5/4g4bWo+uIjK02g=",
         "priv": {
-          "salt": "XRh39wd/tTHUcpp4GnQlVg==",
-          "iv": "p23qL7jIcXJdJCHZ",
-          "data": "1+j2Ab69cgXwVJaowTUchesF3ds0ZIkYbxgGQ3GP67IB3h5fnTK9nS1zhRupCXtzOwM+vsmrPhFgXwZ+W6jG/WVmO21oB/2i7O5JkcnyS+kY4AsKphsd0gTrjgMPEBgTR9AuTJ81f7yI+9bCVyFGlypl4IMrX7xgqQILKkTi8sdFLpiJxfOjyb9L9sTmHEowjIVRQIvAdCcxDuAf1vEvPnZ7frFgSSpgm+XKUq2nylfRkbxv1wRaPi+hnGQ9zdaH8h+9SuxtqTI=",
+          "salt": "nvVoOo1TzzkPisdlptdNjA==",
+          "iv": "iMIzqHK/7NfG5GYj",
+          "data": "Sn0iKOBRi3Gg2bMnmwD6N9xhnuIiofBcm16mTOfRpcI2oQ4x4oSCWMQeN3VJ7tbXnBisypacdSHT7gxRek1T8Pxl1qXSZ09gL8YfvQPlCTlQDDHIff4msbt1M1HFn+0qFv4fwW7ykOHro+gtPIPoX39wD594NQm00G+iJOcEJVkTTyxAqmiFnOtd7XwoYKdLDGz94vgZJadYlsaNG57MomfN/0mfQcjJLkMkeuU/VZMQjsHPqjp4E7cdM5dJofT2sWOJDk+v2MA=",
           "iter": 600000
         },
         "box": {
-          "epk": "BDqVEkBDHkNawNVnEdqweBPKKZ+fZts1941XptzVbIPhfVWl8uA7uZvI6tZy6diKnT7Ri4oR0gp7GNmtbK81djM=",
-          "iv": "K6xs33TTfdQqHHvd",
-          "data": "2m/ErfGwyrFiexViK6D3qqLeRSgz9aZYj/9gzmbaAvNEHuF21puS6Tb5Uci8ak40P7qHRptMHB4OULvt1Vq+jqp46+a0yATH7IcAhXoVRgLsbDwYrIo7oOwxy8T12ttoAtpzDZXyWpzHpiFrKQ=="
+          "epk": "BPUBfl94MGkxZ2g4gOhUFYaOdm6OLONNgKWAJo/oounwSWqlVuMWZND0QY/pnGGKfRBsDlWsPujfYGVOturBX7o=",
+          "iv": "0jKntmRnsEeSToow",
+          "data": "u2m87QRJXAkOJenouuV5RY+eZF774WxuGnpjlX2FaXcwVDdeW5jMtT7vECIzpgu9He3QRmDq5MrWWAjJdkCeQdsMk98iCL7E4JuMf1AE7Aemjs/Vrd12N6H6/H9QHqJmT3XI/TCAmBmegDolkw=="
         }
       },
       "shareLibrary": true,
-      "market": true,
-      "reset": {
-        "kdf": "hkdf",
-        "salt": "rytOEjZlit2YJ5C9suFTRg==",
-        "iv": "CLzBp6e9/Ich1N04",
-        "data": "tv7HDC9X3vFJMUdOnaFP9/wgxY/EwwxBeOe3V3EYSzFgoM7hT8BEdT1dBMND/aCO4giehCeAzZlwSJGMwHOQS7OjnX9yrifvwuXg8LEWmk7T3FQTLkn3tNx7xg9ERL9LSRcIcdJXtpkPuLxl2Q==",
-        "exp": "2026-12-13T21:24:27.316Z"
-      }
+      "market": true
     },
     {
       "name": "morten",
