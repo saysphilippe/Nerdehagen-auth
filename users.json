@@ -43,7 +43,14 @@
         }
       },
       "shareLibrary": true,
-      "market": true
+      "market": true,
+      "reset": {
+        "kdf": "hkdf",
+        "salt": "rytOEjZlit2YJ5C9suFTRg==",
+        "iv": "CLzBp6e9/Ich1N04",
+        "data": "tv7HDC9X3vFJMUdOnaFP9/wgxY/EwwxBeOe3V3EYSzFgoM7hT8BEdT1dBMND/aCO4giehCeAzZlwSJGMwHOQS7OjnX9yrifvwuXg8LEWmk7T3FQTLkn3tNx7xg9ERL9LSRcIcdJXtpkPuLxl2Q==",
+        "exp": "2026-12-13T21:24:27.316Z"
+      }
     },
     {
       "name": "morten",
