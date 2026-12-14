@@ -70,29 +70,22 @@
       "color": "#0891b2",
       "mustChange": false,
       "kp": {
-        "pub": "BPkpa+FVEDeM0ZU3BbyBETHD9JTd2Y77vLQGSfiNR/JwNMWoS8TPX99/w0x2VkNSkJy2f1HdRV8cutyynnnFWz0=",
+        "pub": "BMwfdwmHaO+RXB9y7OgtGa2/rj8/kPDizMdIGWYQ4j7stMlKtJA5KPQM8lwYritIoOohsstNxAcbDXngQ9XlYF0=",
         "priv": {
-          "salt": "5rWd9bxVOzWBMHPOyYtMIQ==",
-          "iv": "9batkkusoOWYWq67",
-          "data": "phQmCcojHnh+mmCjAWcwqPSUwan/NwVCKpoEcGXpnBOyhaGOI6qnM4rKEcMaBvMwdJBDZ3SAi/jJq+UB6BT9XXANfg9C9IHyOMR1x/q3bCnbUHXnSWD8fej1wQt2OTZ8C0e3Rk8GP+g9O342R+lc+0zJGErGBVCDTElD87vDtXMijm46A4l+k/VF9HpewCtAziCLsB0xRQAZ0UFweF5XYwma0sG0hw9U+SoI2lvY/cwEaP0E9WH9yfKRW5rSE1fbLyLmUZt2QQc=",
+          "salt": "i5WNJeBxSbsdxNZseh7zJQ==",
+          "iv": "Meqxmx0HLiVzWNqw",
+          "data": "B8vBWJd7gyzuBVXnUVSq5uiPIAtuKgz2lAnxo/3Z+TQre0kipMZqVS/p23OX+I754qZ+wGE9esk1UE4hmI66h0KwraRcpH+obLDDCLw9KUZHH1me/Q4AIweGuCQYXa/H9c4vdg3uOuN3nErXwgNohr2nlYOajq+/Pf1c6ab887i9GWwYZ8KMbIi8CehMljyK4oOJtQlRehYeF6zqjWWrURgtBtgoCht0PvSocixG7AoIrHJOoG5VFeIbJvTZ3vG9vZQaq5ZNv9A=",
           "iter": 600000
         },
         "box": {
-          "epk": "BGql8t9iLCjwWu6e+zMfgRThHcWrSvfAd23/Zx2QnwueSX7gcjM0IsK2nRL5PhviFH1x4Ne+VNhmKOWG754iXKY=",
-          "iv": "GnVJJXGAgLlNdVvy",
-          "data": "QwBb1TdKqxoCk8kLDkxjx3G/Xu6rEtCiUH8HxnAsW/0gDBWjs+BgS+Cod5tKW4pjx4i2Ze7btL5t77/wOnHiHmrn4a/YdgjYv/+eu7CyaJopry8fWU5VkTRVuqm1Ii48nR3WYt25P4XX+HxT2A=="
+          "epk": "BB7hrn9kYohD6C2bvA+gUiUC71kU2WwWTPVJ6PFbb7opPQCJ18Uv1Jr/9qShuZ6wIAqMR+y1uP2sFxiRyDWr+ok=",
+          "iv": "unSoQcBiqEBNt8Gl",
+          "data": "JKVJSqRsJ/VOl8595U/Drk0o6gXoCyNPhtIwYuO7zW8KtvIvZCsPHZP254G1Q3fmsFcBWVpTNFznP7OJKOTbvSt7Zs8az+3kxLeQJ3ANMk3GlPSSR4B9H6D9scqlW9NpsMF+yE5aopDrFKvu5Q=="
         }
       },
       "shareLibrary": false,
       "shareAms": false,
-      "shareSpoolman": true,
-      "reset": {
-        "kdf": "hkdf",
-        "salt": "WhksCvQ4kzc3q3E+2lsZqw==",
-        "iv": "6bLLdaKqg2qchG9t",
-        "data": "AlPjYqANvzK4umehGxMKqj75cwBp0DUobklDh7YfIoQlX5CPsmEV1AcXJjklxTDqUESpAcxEcqLs6GpOaXg9D5u6Syy8vAO4mxXy9aNM0vvpPeMwXLR1Bap8EmF+f7h1e49WeGM5jB1xvRw0Vg==",
-        "exp": "2026-12-14T18:22:35.350Z"
-      }
+      "shareSpoolman": true
     },
     {
       "name": "athill",
