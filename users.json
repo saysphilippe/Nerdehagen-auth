@@ -88,10 +88,10 @@
       "shareSpoolman": true,
       "reset": {
         "kdf": "hkdf",
-        "salt": "BopKG/RQdeCgzVZUxGN9NA==",
-        "iv": "Mu09wXIYcgJF1cOi",
-        "data": "N8RmcLhpNhcxiCEAG4l+dDYmKTyTWTIcQm362Uqp1wMbQpQ3pc2+vE/jSrab883irlOWBbBArj0KJ/xdDi/O+MeHIwvlJlDY9Culo/dLPxTJIxJexBDvo55znFAT0Zn3nrW2dHidnpki3e89SQ==",
-        "exp": "2026-12-14T18:11:10.214Z"
+        "salt": "WhksCvQ4kzc3q3E+2lsZqw==",
+        "iv": "6bLLdaKqg2qchG9t",
+        "data": "AlPjYqANvzK4umehGxMKqj75cwBp0DUobklDh7YfIoQlX5CPsmEV1AcXJjklxTDqUESpAcxEcqLs6GpOaXg9D5u6Syy8vAO4mxXy9aNM0vvpPeMwXLR1Bap8EmF+f7h1e49WeGM5jB1xvRw0Vg==",
+        "exp": "2026-12-14T18:22:35.350Z"
       }
     },
     {
