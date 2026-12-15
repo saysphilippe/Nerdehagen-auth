@@ -250,6 +250,11 @@
           "data": "XpA1nrNJEFZ/jX7nGA5SYHAWsdmjpJ31tzCu8owEkFZP0NSbrALsjiRFHrDwRrbj3sXDpQORm/mDe0RRjmJiCCHU/LxxOY/FQAm0ZZ2ySX+zX68A8mpHcYn45iRROCNqhpplNzsZV0JeShlBkA=="
         }
       }
+    },
+    {
+      "name": "Andreas Kvisler",
+      "color": "#dc2626",
+      "mustChange": true
     }
   ]
 }
